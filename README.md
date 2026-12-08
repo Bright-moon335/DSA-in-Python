@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
+| [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -168,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0005-longest-palindromic-substring) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->

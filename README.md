@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0238-product-of-array-except-self) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0647-palindromic-substrings) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0189-rotate-array) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
 |  |

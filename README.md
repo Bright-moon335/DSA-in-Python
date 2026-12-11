@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0053-maximum-subarray) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0005-longest-palindromic-substring) |
+| [0014-longest-common-prefix](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0014-longest-common-prefix) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0125-valid-palindrome) |
@@ -186,4 +188,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

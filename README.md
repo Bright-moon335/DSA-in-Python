@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0918-maximum-sum-circular-subarray) |
 ## Heap (Priority Queue)
 |  |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 ## Math
 |  |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0647-palindromic-substrings) |

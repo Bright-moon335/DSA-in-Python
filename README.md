@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0125-valid-palindrome) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0014-longest-common-prefix) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0125-valid-palindrome) |
@@ -199,4 +201,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->

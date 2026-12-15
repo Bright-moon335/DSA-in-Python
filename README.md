@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
 | [1314-matrix-block-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1314-matrix-block-sum) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0680-valid-palindrome-ii) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Search
 |  |
 | ------- |
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Greedy
 |  |
 | ------- |
@@ -197,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0242-valid-anagram) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Trie
 |  |
 | ------- |

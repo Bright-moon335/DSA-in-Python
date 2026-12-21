@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -228,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

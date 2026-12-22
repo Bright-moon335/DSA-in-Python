@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0904-fruit-into-baskets) |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0918-maximum-sum-circular-subarray) |
 ## String
 |  |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Trie
 |  |
@@ -233,4 +237,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0278-first-bad-version) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->

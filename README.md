@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0076-minimum-window-substring) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0344-reverse-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0567-permutation-in-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0680-valid-palindrome-ii) |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0278-first-bad-version) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -211,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Trie

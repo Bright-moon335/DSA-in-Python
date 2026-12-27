@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
+| [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1314-matrix-block-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1314-matrix-block-sum) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+| [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Trie
 |  |
@@ -264,8 +266,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+| [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0455-assign-cookies) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->

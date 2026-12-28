@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0485-max-consecutive-ones) |
+| [0506-relative-ranks](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0704-binary-search) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0239-sliding-window-maximum) |
+| [0506-relative-ranks](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 ## Monotonic Queue
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |

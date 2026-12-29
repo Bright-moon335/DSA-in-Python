@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0680-valid-palindrome-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Search
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Trie

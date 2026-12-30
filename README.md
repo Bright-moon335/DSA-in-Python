@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1314-matrix-block-sum](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1314-matrix-block-sum) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0992-subarrays-with-k-different-integers) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bright-moon335/DSA-in-Python/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Bright-moon335/DSA-in-Python/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/Bright-moon335/DSA-in-Python/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 ## Trie
 |  |
 | ------- |
